@@ -583,12 +583,7 @@ img{ max-width:100%; display:block; }
 
 .team-copy{ max-width:820px; margin:0 auto; text-align:center; }
 
-.team-copy h2{
-  font-family:'Playfair Display',serif;
-  font-size:50px;
-  line-height:1.08;
-  margin-bottom:24px;
-}
+.team-copy h2{ font-weight:400; margin-bottom:24px; }
 .team-copy p:not(.section-kicker){ font-size:16px; color:var(--muted); margin-bottom:16px; }
 
 .team-cards{
@@ -1152,7 +1147,6 @@ img{ max-width:100%; display:block; }
 
   /* --- Quienes somos --- */
   .team{ padding:72px 0 48px; }
-  .team-copy h2{ font-size:32px; }
   .team-copy p:not(.section-kicker){ font-size:15px; }
   .team-cards{ grid-template-columns:1fr; gap:16px; margin-top:32px; }
   .team-card{ padding:26px 22px; border-radius:20px; }
@@ -1249,3 +1243,6 @@ img{ max-width:100%; display:block; }
 }
 
 .lightbox.open img { opacity: 1; }
+#quienes-somos {
+  scroll-margin-top: 80px;
+}
